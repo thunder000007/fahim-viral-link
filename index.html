@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tap to View</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+    #tapBtn {
+      font-size: 30px;
+      padding: 15px 30px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    #tapBtn:hover {
+      background: #0056b3;
+    }
+    #imageContainer {
+      display: none;
+      margin-top: 20px;
+    }
+    img {
+      max-width: 80%;
+      max-height: 80vh;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <button id="tapBtn">Tap Here</button>
+  
+  <div id="imageContainer">
+    <img src="Screenshot 2025-08-22 233833.jpg" alt="Custom Image">
+  </div>
+
+  <script>
+    const tapBtn = document.getElementById("tapBtn");
+    const imageContainer = document.getElementById("imageContainer");
+
+    tapBtn.addEventListener("click", () => {
+      tapBtn.style.display = "none";
+      imageContainer.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
